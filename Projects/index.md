@@ -241,15 +241,15 @@ _It is important to calculate safety stock separately for each SKU_
 
 Goal: Normal safety stock formula assumes demand has a normal distribution. In reality, that is not always the case because of customer demand. Therefore, we calculated safety stock using non-parametric method (using actual order quant vs assuming normal distribution). 
 
-1. Calculate empirical quantiles
+- Calculate empirical quantiles
 
 Here, we used mquantiles() from SciPy to calculate 75%, 90%, and 95% quantiles per SKU.
 
-2. Calculate non-parametric safety stock
+- Calculate non-parametric safety stock
 
 We calculated results for each SKU and added them to the original safety stock table so we could compare.
 
-3. Comparing
+- Comparing
 
 We saw that some SKUs had similar results but others had large differences. Both methods resulted in average safety stock of ~102 units and both identified similar highly demand items as requiring more safety stock. 
 The **non-parametric** shows actual order quantities instead of assuming demand follows normal distribition
