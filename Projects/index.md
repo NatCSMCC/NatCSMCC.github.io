@@ -26,13 +26,13 @@ transaction_data.csv:
 
 holds 760,460 rows and 9 columns
 
-<img src="./assets/img/transactiondata.png" alt="Alt text description" width="500">
+<img src="../assets/img/transactiondata.png" alt="Alt text description" width="500">
 
 meta_data.csv:
 
 holds descriptions of the columns
 
-<img src="./assets/img/metadata.png" alt="Alt text description" width="500">
+<img src="../assets/img/metadata.png" alt="Alt text description" width="500">
 
 ### notebooks:
 
@@ -55,13 +55,13 @@ Assignment1and2.ipynb (this is the notebook with the compiled assignments)
 
 ## Part 1: Data Cleaning
 
-<img src="./assets/img/a1s1.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s1.png" alt="Alt text description" width="500">
 
 For this assignment, we are focusing on data cleaning. We want to inspect and fix any issues/errors in the dataset. After importing Pandas and NumPy, we loaded the transaction dataset. 
 
 We used .info() and .sample() to understand the data and see some examples. Putting 5 inside the () shows 5 random samples.
 
-<img src="./assets/img/a1s2.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s2.png" alt="Alt text description" width="500">
 
 After running, we can see the column names do not match the naming convention in the metadata. 
 We changed them to this:
@@ -69,7 +69,7 @@ sku_numb3r - has a 3 instead of an e --> change to sku_number
 Manufacturing Site - has capitalization and a space --> change to manufacturing_site  
 division Code - has capitalization and a space --> change to division_code
 
-<img src="./assets/img/a1s3.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s3.png" alt="Alt text description" width="500">
 
 
 ## Part 2: Data inspection and outliers
@@ -78,7 +78,7 @@ Here, we wanted to see if the numerical columns and identity values look correct
 
 We can see that there are three things that needed to be addressed: lead time, unit price, and order quantity
 
-<img src="./assets/img/a1s4.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s4.png" alt="Alt text description" width="500">
 
 Lead time values were abnormally high (up to 2,800 days). Most were 28 days exactly.
 
@@ -95,7 +95,7 @@ We used .abs() to convert them into positive numbers.
 
 There were also 39,107 negative order quantities, but this could be due to returns/cancellations, so we didn't change these. 
 
-<img src="./assets/img/a1s5.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s5.png" alt="Alt text description" width="500">
 
 
 ## Part 4: Missing Values (NaN)
@@ -110,11 +110,11 @@ The columns with missing values are sku_number (2,623), inventory_type (13,042),
 
 We removed rows with missing SKU numbers, inventory types, and stocking tpes.
 
-<img src="./assets/img/a1s6.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s6.png" alt="Alt text description" width="500">
 
 Regarding missing manufacturing sites and division codes, we used "Unknown" instead of removing the rows so we could keep more of the original transaction data.
 
-<img src="./assets/img/a1s7.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s7.png" alt="Alt text description" width="500">
 
 ## Part 5: Extract country values
 
@@ -124,7 +124,7 @@ transactions_clean["manufacturing_site"].value_counts()
 
 We created a new column called "country_code" and extrated the info from manufacturing_site.
 
-<img src="./assets/img/a1s8.png" alt="Alt text description" width="500">
+<img src="../assets/img/a1s8.png" alt="Alt text description" width="500">
 
 We saw that there were US (USA), CA (Canada), PL (Poland), JP (Japan)
 
@@ -185,13 +185,13 @@ The dataset has one row per transaction. Safety stock requires statistics for ea
 
 We calculated these with .groupby() and .aggregate() which creates a summary table with one row per 360 SKU
 
-<img src="./assets/img/a2s2.png" alt="Alt text description" width="500">
+<img src="../assets/img/a2s2.png" alt="Alt text description" width="500">
 
 ## Part 3: Calculate Z-scores
 
 We found the z-scores for each service level.
 
-<img src="./assets/img/a2s3.png" alt="Alt text description" width="500">
+<img src="../assets/img/a2s3.png" alt="Alt text description" width="500">
 
 ## Part 4: Calculate safety stock
 
@@ -246,7 +246,7 @@ We calculated results for each SKU and added them to the original safety stock t
 We saw that some SKUs had similar results but others had large differences. Both methods resulted in average safety stock of ~102 units and both identified similar highly demand items as requiring more safety stock. 
 The **non-parametric** shows actual order quantities instead of assuming demand follows normal distribition
 
-<img src="./assets/img/a2sq.png" alt="Alt text description" width="500">
+<img src="../assets/img/a2sq.png" alt="Alt text description" width="500">
 
 # Findings:
 
