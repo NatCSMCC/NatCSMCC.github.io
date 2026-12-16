@@ -1,5 +1,6 @@
 # OM620: Tools and Technologies for Business Analytics
 ## Fall 2026 with Majid Karimi
+## Link to my repository: [OM620-Assignments](https://github.com/NatCSMCC/OM620-Assignments)
 
 ### *Note:*
 #### If you have trouble seeing the images, right click on one and select "Open image in new tab"
