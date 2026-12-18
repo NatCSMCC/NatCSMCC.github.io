@@ -102,7 +102,9 @@ JUNE 2015 – JULY 2021
 
 [This link takes you to a "How-To" guide on creating an e-portfolio](/Portfolio_Steps/)
 
-[This link takes you to a my VS Code assignments I've done](/Projects/)
+[This link takes you to my VS Code assignments for OM 620](/Projects/)
+
+[This link takes you to a project I completed in OM 621 about Transportation Cost Estimation and Forecasting](/TransportationProject/)
 
 ### Fun Facts:
 
