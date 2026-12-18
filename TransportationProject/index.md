@@ -59,7 +59,7 @@ The 3-Minute story was created to help communicate the transportation cost probl
 
 As a supply chain consultant, my goal is to help SEKO Logistics improve its ability to estimate transportation costs when there are delayed shipment invoices. Transportation activities may happen weeks to months before the company gets the invoices. The exact costs will eventually be received, but the delay causes difficulties when preparing budgets and monitoring transportation spending. For companies managing transportation activities across multiple manufacturing sites and divisions, not having the cost information at the right time hinders financial planning. To address this, I would analyze historical transportation data, shipment dates, invoice arrival times, and transportation costs to find patterns that help with cost estimation. The patterns can be used to develop estimates for transportation expenses before the actual invoices arrive. Then they could be compared with the actual invoice amounts to evaluate estimate accuracy and find opportunities for improvement. A better estimation and forecasting system could help with greater visibility into transportation spending and help the company anticipate expenses rather than waiting for the invoices. In doing this, SEKO Logistics could strengthen its financial planning and make better decisions about its logistics operations. 
 
- ### __Outcome__
+### __Outcome__
  
 The 3-Minute Story established the main goal of the project:
 
@@ -71,7 +71,7 @@ Which guides the data analysis and dashboard development.
 
 This storyboard was created to organize the proposed analysis visually. It starts with the transportation budgeting problem and then progresses through historical data analysis, comparison of transportation cost, forecasting, and potential solutions.The storyboard outlines the importance of comparing estimated expenses with actual invoice amounts to evaluate the accuracy of the forecasting system. 
 
-<img src="./img/storyboarding.png" alt="" width="500">
+<img src="../assets/img/storyboarding.png" alt="" width="500">
 
 __*Note:*__ It is recommended to use paper sticky notes for ease of changing and organizing ideas. Digital is also fine!
 
@@ -88,7 +88,7 @@ After defining the business problem, this next part involved examining the trans
 
 The first step was to examine the dataset and determine whether or not it contains the information I identified during the planning stage. The dataset holds transportation data from 2022 to 2024. 
 
-<img src="./img/picofdata.png" alt="" width="500">
+<img src="../assets/img/picofdata.png" alt="" width="500">
 
 Link to the dataset [here](https://github.com/NatCSMCC/OM-621-Assignments/tree/main/data)
 
@@ -147,7 +147,7 @@ The three regions were:
 
 Small multiples were used to show the regional comparisons in separate panels.
 
-<img src="./img/transportation_by_site.png" alt="" width="500">
+<img src="../assets/img/transportation_by_site.png" alt="" width="500">
 
 ### Findings
 
@@ -159,7 +159,7 @@ Small multiples were used to show the regional comparisons in separate panels.
 
 The dataset was examined to see which transportation methods were used most frequently. The original bar chart was difficult to read because of the long transportation mode labels. I created a horizontal bar chat using coord_flip() to make it easier to read.
 
-<img src="./img/transportation_by_mode.png" alt="" width="500">
+< src="../assets//transportation_by_mode.png" alt="" width="500">
 
 ### Findings
 
@@ -192,9 +192,9 @@ This measures the time between shipping and invoice date for each record.
 
 I created Histograms and density plots to find the invoice delay distributions across manufacturing sites and regions. __Histograms__ show how often different delay ranges occurred and ___Density Plots__ show where values are concentrated Several of the unrefined charts had overlapping information, which made them hard to understand. Small multiples made using facet_wrap() helped separate region and site distributions. 
 
-<img src="./img/delay_hist_region.png" alt="" width="500">
+<img src="../assets/img/delay_hist_region.png" alt="" width="500">
 
-<img src="./img/delay_hist_site.png" alt="" width="500">
+<img src="../assets/img/delay_hist_site.png" alt="" width="500">
 
 ### Findings
 
@@ -221,19 +221,19 @@ After analyzing transportation activity and invoice delays, I shifted toward his
 
 The first visualization showed individual invoice amounts by shipping date, but the large number of transportation records made the chart cluttered and difficult to understand.
 
-<img src="./img/invoice_before.png" alt="" width="500">
+<img src="../assets/img/invoice_before.png" alt="" width="500">
 
 ### Quarterly Transportation Costs
 
 To improve the visualization, invoice amounts were aggregated into quarterly totals using pd.Grouper(). This combined individual invoice amounts into quarterly spending totals.I  then used a line chart to show changes in transportation expenses over time.
 
-<img src="./img/quarterly_invoice.png" alt="" width="500">
+<img src="../assets/img/quarterly_invoice.png" alt="" width="500">
 
 ### Transportation Costs by Mode
 
 The quarterly analysis was also separated by transportation mode. Small multiples were used to show each transportation mode in a separate panel, which made it easier to examine historical spending patterns for individual transportation modes.
 
-<img src="./img/invoice_by_mode.png" alt="" width="500">
+<img src="../assets/img/invoice_by_mode.png" alt="" width="500">
 
 ### Findings
 
@@ -269,7 +269,7 @@ Power Query was used to prepare the datasets for analysis. Transportation mode d
 
 I created a star schema model by connecting the transportation transaction table to the manufacturing site and division tables using many-to-one relationships. The transaction table contains transportation records and invoice amounts, while the other tables give additional information about manufacturing sites and divisions.This structure allows transportation costs and invoice delays to be analyzed by manufacturing city and division. For example, displaying city names instead of site codes makes the dashboard easier to understand.
 
-<img src="./img/modelview.png" alt="" width="500">
+<img src="../assets/img/modelview.png" alt="" width="500">
 
 ### Creating the Delay Column
 
@@ -297,7 +297,7 @@ The page includes:
 - A clustered bar chart comparing transportation costs by mode and region
 - A year slicer
 
-<img src="./img/Overview.png" alt="" width="500">
+< src="../assets//Overview.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
 
@@ -321,7 +321,7 @@ The page includes:
 - Histograms showing delay distributions
 - Slicers for manufacturing city, division, and year
 
-<img src="./img/delay.png" alt="" width="500">
+< src="../assets//delay.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
 
@@ -346,7 +346,7 @@ The page includes:
 - A 95% confidence interval
 - Slicers for manufacturing city, division, and transportation mode
 
-<img src="./img/forecasting.png" alt="" width="500">
+< src="../assets//forecasting.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
 
