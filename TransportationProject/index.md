@@ -1,6 +1,8 @@
 
 # OM 621: Transportation Cost Estimation and Forecasting
 
+## Fall 2026 with Majid Karimi
+
 ## Link to my repository: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments)
 
 __Note:__ If you have trouble seeing the images, right click and select "Open image in new tab"
