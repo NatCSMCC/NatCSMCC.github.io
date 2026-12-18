@@ -371,6 +371,8 @@ The page includes:
 - Contact information.
 - Information buttons were included on the analytical pages to make it easier to navigate back and forth between the pages and the definitions.
 
+<img src="../assets/img/definitions.png" alt="" width="500">
+
 ### Outcome
 
 This page gives more context for interpreting the dashboard and helps users understand the information presented in the visualizations.
