@@ -3,6 +3,8 @@
 
 ## Link to my repository: [OM-621-Assignments](https://github.com/NatCSMCC/OM-621-Assignments)
 
+__Note:__ If you have trouble seeing the images, right click and select "Open image in new tab"
+
 ## Executive Summary:
 
 This project focuses on estimating transportation cost and forecasting. A big challenge companies must contend with is transportation invoices arriving late after shipments have already gone out. These delays make budgeting difficult because transportation expenses may have been incurred before exact cost is known. The project was developed around the hypothetical scenario in which I was a consultant for SEKO Logistics, a global logistics company, with a San Diego location. The goal was to see how historical transportation data could help with visibility into transportation costs and support future budgeting decisions.
