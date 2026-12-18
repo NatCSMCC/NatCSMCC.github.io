@@ -159,7 +159,7 @@ Small multiples were used to show the regional comparisons in separate panels.
 
 The dataset was examined to see which transportation methods were used most frequently. The original bar chart was difficult to read because of the long transportation mode labels. I created a horizontal bar chat using coord_flip() to make it easier to read.
 
-< src="../assets//transportation_by_mode.png" alt="" width="500">
+<img src="../assets/img/transportation_by_mode.png" alt="" width="500">
 
 ### Findings
 
@@ -297,7 +297,7 @@ The page includes:
 - A clustered bar chart comparing transportation costs by mode and region
 - A year slicer
 
-< src="../assets//Overview.png" alt="" width="500">
+<img src="../assets/img/Overview.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
 
@@ -321,7 +321,7 @@ The page includes:
 - Histograms showing delay distributions
 - Slicers for manufacturing city, division, and year
 
-< src="../assets//delay.png" alt="" width="500">
+<img src="../assets/img/delay.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
 
@@ -346,7 +346,7 @@ The page includes:
 - A 95% confidence interval
 - Slicers for manufacturing city, division, and transportation mode
 
-< src="../assets//forecasting.png" alt="" width="500">
+<img src="../assets/img/forecasting.png" alt="" width="500">
 
 ### Why These Visualizations Were Used
 
