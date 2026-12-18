@@ -8,6 +8,13 @@ layout: default
 
 **Phone Number:** (760) 310-2461
 
+# Projects
+
+[This link takes you to a "How-To" guide on creating an e-portfolio](/Portfolio_Steps/)
+
+[This link takes you to my VS Code assignments for OM 620](/Projects/)
+
+[This link takes you to a project I completed in OM 621 about Transportation Cost Estimation and Forecasting](/TransportationProject/)
 
 # About me
 
@@ -98,13 +105,6 @@ JUNE 2015 – JULY 2021
 4. Dean’s List award for academic achievement Fall 2025
 5. Dean’s List award for academic achievement Spring 2026
 
-# Projects
-
-[This link takes you to a "How-To" guide on creating an e-portfolio](/Portfolio_Steps/)
-
-[This link takes you to my VS Code assignments for OM 620](/Projects/)
-
-[This link takes you to a project I completed in OM 621 about Transportation Cost Estimation and Forecasting](/TransportationProject/)
 
 ### Fun Facts:
 
